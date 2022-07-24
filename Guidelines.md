@@ -18,7 +18,7 @@ Features:
 
 Please note: if you use a custom domain, replace _login.salesforce.org_ with your custom domain.
 
-## Configuration
+## Configure
 
 Following are the configuration steps. 
 
