@@ -25,7 +25,7 @@ Following are the configuration steps.
 Be careful! All of them are mandatory and **must be executed in the right sequence**.
 
 ### Step 1 - Check Custom Metadata Type
-1. go to Setup --> Quick Find, type `Custom Metadata Types` --> click` User Inactivation Setting`
+1. go to Setup &rarr; Quick Find, type `Custom Metadata Types` &rarr; click` User Inactivation Setting`
 2. press the button `Manage User Inactivation Setting`
 3. open the record `Default`
 4. update the record as per your convenience
@@ -52,7 +52,7 @@ In this step you are going to schedule the job that processes the logic to freez
 
 **Be Careful! Ensure that you executed all the steps above**.
 
-1. go to Setup --> Quick Find, type `Apex Classes` --> click `Schedule Apex`
+1. go to Setup &rarr; Quick Find, type `Apex Classes` &rarr; click `Schedule Apex`
 2. Set the following field values:
 * Job Name: User Inactivation
 * Apex Class: UserInactivationSchedulable_mm
