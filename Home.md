@@ -16,7 +16,7 @@ Features:
 * Production: https://login.salesforce.com/packaging/installPackage.apexp?p0=04t7R000000j9Nf
 * Sandbox: https://test.salesforce.com/packaging/installPackage.apexp?p0=04t7R000000j9Nf
 
-Please note: if you use a custom domain, replace _login.salesforce.org_ with your custom domain.
+Please note: if you use a custom domain, replace _login.salesforce.com_ with your custom domain.
 
 ## Configure
 
